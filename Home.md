@@ -1,1 +1,8 @@
-Inspector was created for the purpose of identifying users, on a Linux based system, who have successfully and unsuccessfully logged into/switch to the root user account as well as those who have successfully and unsuccessfully switched to a different user on the system. It does this by looking for a hardcoded pattern/string/set of lines that are written to /var/log/auth.log. These patterns can be looked at in identifying-patterns.odt.
+All documentation for Inspector is located at https://inspector-project.readthedocs.io
+
+There are currently 2 versions of the documentation, which are the latest (connected to the release branch) and the master (connected to the master branch).
+
+Documentation versions:
+
+* Latest (release/latest branch): https://inspector-project.readthedocs.io/en/latest/
+* Master (master branch): https://inspector-project.readthedocs.io/en/master/
